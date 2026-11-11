@@ -218,3 +218,15 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# Original dataset
+/data/raw/
+
+# Generated models and feature arrays
+/models/
+*.npz
+*.npy
+
+# macOS files
+.DS_Store
